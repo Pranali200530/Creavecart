@@ -1,0 +1,63 @@
+.place-order {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 100px;
+    width: 100%;
+}
+.place-order-left {
+    width: 100%;
+    max-width: 500px;
+}
+.place-order-left .title {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+.place-order-left input {
+    margin-bottom: 15px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #c5c5c5;
+    border-radius: 4px;
+    outline-color: tomato;
+}
+.place-order-left .multi-fields {
+    display: flex;
+    gap: 10px;
+}
+.place-order-right {
+    width: 280px;
+}
+.cart-totals {
+    width: 100%;
+    gap: 15px;
+}
+.cart-totals-details {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+.cart-totals-details .row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 16px;
+}
+.cart-totals-details .total {
+    border-top: 1px solid #ccc;
+    padding-top: 25px;
+    font-weight: bold;
+    gap:15px;
+}
+.proceed-btn {
+    margin-top: 20px;
+    width: 100%;
+    padding: 12px 0;
+    background: tomato;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+}
